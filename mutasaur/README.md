@@ -1,10 +1,18 @@
 # Mutasaur
 
-A pixel-art dinosaur roguelike for phones. Pick a Tyrannosaurus, Velociraptor, Triceratops or Dilophosaurus,
-survive waves of prehistoric creatures, and on every level-up splice in a trait from another prehistoric animal
-(Stegosaurus plates, Spinosaurus sail, Pteranodon wings, Megalodon teeth, Smilodon fangs, and more). Each trait
-changes your stats and your sprite. Bosses: Carnotaurus at 5:00, Giganotosaurus at 10:00.
+A pixel-art dinosaur dungeon-crawler roguelike for phones. Pick a Tyrannosaurus, Velociraptor, Triceratops or
+Dilophosaurus and fight through three floors (Fern Jungle, Tar Marsh, Ember Rift). Each floor is a grid of rooms:
+locked fight rooms, a treasure room (take one of two traits), an amber shop, and a boss
+(Carnotaurus, Spinosaurus, Giganotosaurus). Beating a boss evolves you (Hatchling → Adult → Apex) and opens the trapdoor down.
 
-Open `index.html` in any browser. Everything, including sprites, ground, music and sound, is generated in that one file.
+Kills drop DNA; each full DNA bar lets you splice in one of three traits from another prehistoric animal
+(Stegosaurus plates, Pteranodon wings, Megalodon teeth, Smilodon fangs, Ankylosaurus club, and more).
+Every trait has three levels, and each level visibly reshapes your sprite and changes your stats.
 
-Controls: drag anywhere to move (WASD/arrows on desktop); attacks are automatic; the orange button (Space) fires your special.
+Open `index.html` in any browser. Sprites, rooms, icons, music and sound are all generated in that one file.
+
+Controls
+- Touch: left thumb moves; right thumb attacks (tap = auto-aim at the nearest enemy, drag = aim); blue button dodges (i-frames), orange button is your special.
+- Keyboard/mouse: WASD to move, arrows or hold the mouse to aim and attack, J to auto-attack, Space/Shift to dodge, E/Q for the special, Esc to pause.
+
+Every third hit in a combo is a heavy finisher. Enemies telegraph their attacks with red lanes, rings and "!" marks, so you can dodge through them.
